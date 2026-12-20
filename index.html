@@ -1,0 +1,2516 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>VOLT Detailing — преміальний детейлінг у Києві</title>
+
+<meta name="description" content="Преміальний автомобільний детейлінг у Києві. Полірування, керамічне покриття, захисна плівка та комплексний догляд за автомобілем.">
+<meta name="theme-color" content="#090909">
+<meta name="robots" content="noindex, follow">
+<meta property="og:title" content="VOLT Detailing — мистецтво бездоганності">
+<meta property="og:description" content="Преміальний автомобільний детейлінг. Демонстраційний проєкт для портфоліо.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23090909'/%3E%3Cpath d='M6 7L16 25L26 7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Unbounded:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="preload" as="image" href="./porsche.png" media="(min-width:901px)" fetchpriority="high">
+<link rel="preload" as="image" href="./porsche-mobile.png" media="(max-width:900px)" fetchpriority="high">
+
+<style>
+:root{
+  --bg:#090909;
+  --surface:#141414;
+  --text:#f5f5f3;
+  --muted:#aaa;
+  --silver:#a8a9ad;
+  --platinum:#dcdcdc;
+  --line:#2a2a2a;
+  --pad:clamp(20px,5vw,88px);
+  --space:clamp(80px,11vw,180px);
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --display:'Unbounded',sans-serif;
+}
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:80px;
+  background:var(--bg);
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Manrope',Arial,sans-serif;
+  font-size:16px;
+  line-height:1.65;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+body:has(dialog[open]){overflow:hidden}
+h1,h2,h3,p,figure,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
+button,input,textarea,select{font:inherit}
+button,a{color:inherit}
+button{
+  background:none;
+  border:0;
+  padding:0;
+  cursor:pointer;
+}
+a{text-decoration:none}
+img{display:block;width:100%;max-width:100%}
+button:focus-visible,a:focus-visible,summary:focus-visible{
+  outline:2px solid white;
+  outline-offset:5px;
+}
+::selection{background:#ddd;color:#090909}
+[hidden]{display:none!important}
+.wrap{
+  width:100%;
+  max-width:1800px;
+  padding-inline:var(--pad);
+  margin-inline:auto;
+}
+.section{padding-block:var(--space)}
+.line{border-top:1px solid var(--line)}
+.muted{color:var(--muted)}
+.silver{color:var(--silver)}
+.label{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  color:var(--silver);
+  font-size:11px;
+  font-weight:600;
+  line-height:1.5;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+}
+.label::before{
+  content:"";
+  height:1px;
+  width:32px;
+  background:currentColor;
+  flex-shrink:0;
+}
+.title{
+  margin-top:28px;
+  font-size:clamp(32px,6.15vw,110px);
+  line-height:1.04;
+  font-weight:500;
+  text-transform:uppercase;
+  letter-spacing:-.035em;
+  overflow-wrap:break-word;
+}
+.title span{display:block;color:var(--silver)}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:20px;
+  min-height:56px;
+  padding:14px 28px;
+  background:var(--platinum);
+  color:#090909;
+  font-size:12px;
+  line-height:1.4;
+  text-transform:uppercase;
+  letter-spacing:.15em;
+  font-weight:700;
+  border:1px solid transparent;
+  transition:background .35s,color .35s,border .35s;
+}
+.btn:hover{background:#fff}
+.btn:disabled{opacity:.4;cursor:default}
+.btn span,.text-link span{
+  font-size:19px;
+  line-height:1;
+  transition:transform .4s var(--ease);
+}
+.btn:hover span,.text-link:hover span{
+  transform:translate(3px,-3px);
+}
+.outline{
+  background:transparent;
+  border-color:#444;
+  color:var(--text);
+}
+.outline:hover{background:#222;border-color:#999}
+.text-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  min-height:46px;
+  border-bottom:1px solid #aaa;
+  font-size:12px;
+  line-height:1.4;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  font-weight:600;
+}
+.icon-btn{
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  flex-shrink:0;
+  font-size:23px;
+  line-height:1;
+  border:1px solid #ffffff45;
+  transition:background .3s,border .3s;
+}
+.icon-btn:hover{
+  border-color:white;
+  background:#ffffff15;
+}
+.logo{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  font-family:var(--display);
+  letter-spacing:.48em;
+  font-weight:500;
+  font-size:18px;
+}
+
+/* Навігація */
+.header{
+  position:fixed;
+  inset:0 0 auto;
+  z-index:50;
+  border-bottom:1px solid transparent;
+  transition:background .5s,border .5s;
+}
+.header.scrolled{
+  background:#090909f5;
+  backdrop-filter:blur(18px);
+  border-color:var(--line);
+}
+.header-inner{
+  min-height:88px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  transition:min-height .4s;
+}
+.scrolled .header-inner{min-height:70px}
+.navigation{
+  display:flex;
+  gap:clamp(18px,2.5vw,48px);
+}
+.navigation a{
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.15em;
+  font-weight:600;
+  padding-block:14px;
+  position:relative;
+}
+.navigation a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:7px;
+  height:1px;
+  background:white;
+  transform:scaleX(0);
+  transform-origin:right;
+  transition:transform .4s var(--ease);
+}
+.navigation a:hover::after{
+  transform:scaleX(1);
+  transform-origin:left;
+}
+.header .btn{min-height:46px;padding:12px 20px}
+.burger{
+  display:none;
+  width:46px;
+  height:46px;
+}
+.burger i{
+  display:block;
+  width:26px;
+  height:1px;
+  background:white;
+  margin:7px auto;
+}
+
+/* Перший екран */
+.hero{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  align-items:center;
+  min-height:100vh;
+  min-height:100svh;
+  overflow:hidden;
+  background:#080808;
+}
+.slides,.slide,.hero-shade{
+  position:absolute;
+  inset:0;
+}
+.slides{z-index:-3}
+.slide{
+  opacity:0;
+  transition:opacity 1.6s var(--ease);
+  overflow:hidden;
+}
+.slide.active{opacity:1}
+.slide picture,.slide img{
+  display:block;
+  width:100%;
+  height:100%;
+}
+.slide img{
+  object-fit:cover;
+  object-position:72% 50%;
+  transform-origin:70% center;
+}
+.slide.active img{animation:cinematic 14s ease-out both}
+.hero.paused .slide img{animation-play-state:paused}
+@keyframes cinematic{
+  from{transform:scale(1)}
+  to{transform:scale(1.045)}
+}
+.hero-shade{
+  z-index:-2;
+  pointer-events:none;
+  background:
+  linear-gradient(90deg,#090909e6 0%,#09090991 27%,transparent 61%),
+  linear-gradient(0deg,#090909de 0%,transparent 32%),
+  linear-gradient(180deg,#09090970,transparent 20%);
+}
+.hero-content{padding-block:140px 160px}
+.hero .label{color:#ddd}
+.hero h1{
+  font-size:clamp(38px,4.75vw,90px);
+  font-weight:500;
+  line-height:1.06;
+  letter-spacing:-.035em;
+  text-transform:uppercase;
+  margin-top:25px;
+}
+.hero h1 span{display:block}
+.hero-description{
+  color:#d0d0d0;
+  max-width:34ch;
+  margin-top:24px;
+  font-size:clamp(16px,1.25vw,21px);
+}
+.hero-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:14px;
+  margin-top:34px;
+}
+.hero-actions .btn{min-width:230px}
+.hero-bottom{
+  position:absolute;
+  bottom:32px;
+  left:50%;
+  transform:translateX(-50%);
+  display:flex;
+  align-items:center;
+  gap:28px;
+}
+.counter{
+  font:400 12px var(--display);
+  letter-spacing:.12em;
+  white-space:nowrap;
+}
+.progress{
+  flex:1;
+  min-width:0;
+  height:1px;
+  overflow:hidden;
+  background:#ffffff35;
+}
+.progress i{
+  display:block;
+  width:100%;
+  height:1px;
+  background:white;
+  transform:scaleX(0);
+  transform-origin:left;
+}
+.controls{display:flex;gap:8px}
+#pause{font-size:15px}
+.scroll-link{
+  font-size:10px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:#ccc;
+}
+
+/* Філософія */
+.philosophy-top{
+  display:grid;
+  grid-template-columns:1fr 2fr;
+  gap:50px;
+  align-items:start;
+}
+.philosophy-top .label{padding-top:10px}
+.statement{
+  font-size:clamp(25px,3.5vw,62px);
+  font-weight:400;
+  line-height:1.25;
+  letter-spacing:-.025em;
+}
+.statement em{font-style:normal;color:var(--silver)}
+.philosophy-bottom{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10%;
+  align-items:end;
+  margin-top:80px;
+}
+.crop{
+  position:relative;
+  overflow:hidden;
+}
+.crop img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.detail-photo{aspect-ratio:5/4}
+.detail-photo img{
+  object-position:71% 50%;
+  transform:scale(1.65);
+  transform-origin:65% 55%;
+}
+.caption{
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:.2em;
+  margin-top:14px;
+}
+.philosophy-bottom p{
+  color:var(--muted);
+  font-size:clamp(16px,1.4vw,23px);
+  max-width:38ch;
+}
+
+/* Послуги */
+.section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:35px;
+  margin-bottom:clamp(40px,6vw,95px);
+}
+.section-heading>p{
+  color:var(--muted);
+  max-width:32ch;
+  font-size:17px;
+  padding-bottom:5px;
+}
+details{border-bottom:1px solid var(--line)}
+details:first-child{border-top:1px solid var(--line)}
+summary{
+  cursor:pointer;
+  list-style:none;
+}
+summary::-webkit-details-marker{display:none}
+.service-head{
+  display:grid;
+  grid-template-columns:55px minmax(0,1fr) auto auto;
+  gap:28px;
+  align-items:center;
+  min-height:120px;
+  padding-block:24px;
+  transition:padding .35s,color .35s;
+}
+.number{
+  font:400 12px var(--display);
+  color:var(--silver);
+}
+.service-name{
+  font-size:clamp(20px,3vw,54px);
+  line-height:1.15;
+  text-transform:uppercase;
+  font-weight:500;
+  letter-spacing:-.02em;
+}
+.price{color:var(--muted);white-space:nowrap}
+.toggle{
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  border:1px solid #444;
+  border-radius:50%;
+  font-size:25px;
+  font-weight:300;
+  line-height:1;
+  transition:transform .4s,background .4s,color .4s;
+}
+details[open] .toggle{
+  transform:rotate(45deg);
+  color:#090909;
+  background:#ddd;
+}
+details[open] .service-name{color:var(--silver)}
+.service-content{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:8%;
+  padding:12px 0 55px 83px;
+}
+.service-content p{
+  color:#ccc;
+  margin-bottom:22px;
+  max-width:50ch;
+}
+.service-content li{
+  border-top:1px solid var(--line);
+  padding-block:12px;
+  color:var(--muted);
+  font-size:15px;
+}
+.service-content li::before{
+  content:"—";
+  margin-right:14px;
+}
+.service-content .btn{margin-top:22px}
+.service-art{
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:flex-start;
+  padding:28px;
+  border:1px solid var(--line);
+  background:linear-gradient(135deg,#191919,#0c0c0c);
+}
+.service-art strong{
+  font:300 clamp(50px,10vw,155px)/1 var(--display);
+  color:#383838;
+}
+.service-art small{
+  color:var(--silver);
+  letter-spacing:.16em;
+  text-transform:uppercase;
+}
+.service-art b{font-size:24px;font-weight:400}
+
+/* Галерея */
+.gallery{
+  display:grid;
+  grid-template-columns:1.7fr 1fr;
+  align-items:start;
+  gap:clamp(22px,4vw,70px);
+}
+.project{
+  width:100%;
+  min-width:0;
+  text-align:left;
+}
+.project:nth-child(2){margin-top:12vw}
+.project .crop{display:block;aspect-ratio:16/10}
+.project:nth-child(2) .crop{aspect-ratio:4/5}
+.project img{
+  transition:transform 1.2s var(--ease);
+  object-position:70% center;
+}
+.project:nth-child(2) img{object-position:center 40%}
+.project:hover img{transform:scale(1.055)}
+.project-info{
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:6px 12px;
+  padding-top:16px;
+  border-top:1px solid var(--line);
+  margin-top:18px;
+}
+.project-info b{font-size:18px;font-weight:600}
+.project-info small{
+  grid-column:1;
+  color:var(--muted);
+  font-size:14px;
+}
+.project-info i{
+  grid-row:1/3;
+  grid-column:2;
+  align-self:center;
+  font-size:25px;
+  font-style:normal;
+}
+.work-note{
+  color:var(--muted);
+  margin-top:55px;
+  font-size:13px;
+  max-width:75ch;
+}
+
+/* Студія */
+.studio-grid{
+  display:grid;
+  grid-template-columns:.9fr 1fr;
+  gap:8%;
+  align-items:start;
+}
+.studio-image{
+  position:sticky;
+  top:100px;
+  aspect-ratio:4/5;
+}
+.studio-image img{object-position:50% 38%}
+.studio-grid .title{font-size:clamp(32px,4vw,72px)}
+.studio-intro{margin:30px 0 45px;color:#ccc}
+.advantages li{
+  display:flex;
+  gap:30px;
+  border-top:1px solid var(--line);
+  padding:25px 0;
+}
+.advantages h3{
+  font-weight:500;
+  font-size:21px;
+  line-height:1.3;
+  text-transform:uppercase;
+}
+.advantages p{
+  color:var(--muted);
+  margin-top:10px;
+  font-size:15px;
+}
+.advantages .number{padding-top:7px}
+
+/* Калькулятор */
+.calculator{
+  margin-top:55px;
+  display:grid;
+  grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);
+  background:var(--surface);
+  border:1px solid var(--line);
+}
+.config,.result{
+  min-width:0;
+  padding:clamp(24px,3.5vw,55px);
+}
+.config{border-right:1px solid var(--line)}
+.step-title{
+  display:flex;
+  gap:15px;
+  align-items:baseline;
+  padding-bottom:17px;
+  border-bottom:1px solid var(--line);
+  margin-bottom:22px;
+  letter-spacing:.15em;
+  font-size:12px;
+  font-weight:600;
+  text-transform:uppercase;
+}
+.cars{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+.car{
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  padding:20px 5px;
+  color:#aaa;
+  border:1px solid #343434;
+  transition:all .35s;
+}
+.car svg{
+  width:100%;
+  max-width:220px;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.5;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.car svg .fine{stroke-width:1;opacity:.75}
+.car b{
+  font-size:10px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  font-weight:600;
+}
+.car:hover,.option:hover{border-color:#888}
+.car[aria-checked="true"],.option[aria-pressed="true"]{
+  color:white;
+  border-color:#ddd;
+  background:#ffffff08;
+}
+.explanation{
+  margin:15px 0 40px;
+  font-size:13px;
+  color:var(--muted);
+}
+.options{display:grid;gap:10px}
+.option{
+  display:grid;
+  grid-template-columns:22px minmax(0,1fr) auto;
+  align-items:center;
+  gap:14px;
+  padding:16px;
+  min-height:64px;
+  border:1px solid #343434;
+  text-align:left;
+  transition:all .35s;
+  font-size:15px;
+}
+.option small{color:var(--muted);white-space:nowrap}
+.check{
+  width:20px;
+  height:20px;
+  display:grid;
+  place-items:center;
+  border:1px solid #888;
+  color:transparent;
+  font-size:14px;
+}
+.option[aria-pressed="true"] .check{
+  background:#ddd;
+  color:#090909;
+  border-color:#ddd;
+}
+.result{
+  position:sticky;
+  top:75px;
+  align-self:start;
+}
+.total{
+  margin:30px 0 15px;
+  font-size:clamp(36px,4.5vw,78px);
+  font-weight:300;
+  letter-spacing:-.045em;
+  line-height:1.15;
+  white-space:nowrap;
+}
+#resultMeta{font-size:14px;color:var(--muted)}
+#resultList{margin-block:25px}
+#resultList li{
+  padding:13px 0;
+  display:flex;
+  justify-content:space-between;
+  gap:14px;
+  border-top:1px solid var(--line);
+  font-size:14px;
+}
+#resultList li span:last-child{
+  white-space:nowrap;
+  color:#bbb;
+}
+.result .btn{width:100%;margin-top:10px}
+.calc-note{margin-top:20px;color:var(--muted);font-size:14px}
+
+/* Запитання */
+.faq-grid{
+  display:grid;
+  grid-template-columns:.9fr 1fr;
+  gap:8%;
+}
+.faq-grid .title{font-size:clamp(32px,4.7vw,80px)}
+.question{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:90px;
+  padding-block:18px;
+  font-size:clamp(17px,1.45vw,24px);
+  font-weight:500;
+  line-height:1.4;
+}
+.question .toggle{flex-shrink:0}
+.answer{padding:0 40px 28px 0;color:var(--muted)}
+
+/* Фінальний екран */
+.final{
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  align-items:end;
+  min-height:90svh;
+  overflow:hidden;
+}
+.final picture,.final::after{
+  position:absolute;
+  inset:0;
+}
+.final picture{z-index:-2}
+.final img{
+  height:100%;
+  object-fit:cover;
+  object-position:70% center;
+}
+.final::after{
+  content:"";
+  z-index:-1;
+  background:
+    linear-gradient(0deg,#090909 0%,#09090966 45%,transparent),
+    linear-gradient(90deg,#09090999,transparent 80%);
+}
+.final .wrap{padding-block:100px}
+.final p{margin-block:25px 35px;color:#ddd;font-size:19px}
+.final .btn{min-height:68px}
+
+/* Футер */
+.footer{padding-top:85px}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.3fr 1fr 1fr 1fr;
+  gap:40px;
+}
+.footer h3{
+  color:var(--silver);
+  font-size:11px;
+  text-transform:uppercase;
+  letter-spacing:.2em;
+  margin-bottom:22px;
+}
+.footer p,.footer li{font-size:15px;line-height:2}
+.footer p{color:var(--muted)}
+.footer a:hover{color:var(--silver)}
+.footer .btn{margin-top:20px;min-height:44px}
+.footer-logo{
+  display:block;
+  width:100%;
+  margin:70px 0 25px;
+  font-family:var(--display);
+}
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  padding-block:25px;
+  border-top:1px solid var(--line);
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* Модальні вікна */
+dialog{
+  color:var(--text);
+  background:var(--surface);
+  border:1px solid #333;
+  padding:0;
+  max-width:calc(100% - 32px);
+  max-height:calc(100svh - 32px);
+  overscroll-behavior:contain;
+}
+dialog::backdrop{
+  background:#000c;
+  backdrop-filter:blur(7px);
+}
+dialog[open]{animation:appear .35s var(--ease)}
+@keyframes appear{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:none}
+}
+.close{
+  position:absolute;
+  top:18px;
+  right:18px;
+  z-index:5;
+  background:#111a;
+}
+#booking{width:620px}
+.modal-content{padding:clamp(24px,4vw,50px)}
+.modal-content h2{
+  font-size:clamp(25px,3vw,36px);
+  font-weight:500;
+  text-transform:uppercase;
+  line-height:1.15;
+  margin:25px 0 14px;
+  padding-right:20px;
+}
+.demo-text{
+  color:var(--muted);
+  font-size:14px;
+  margin-bottom:25px;
+}
+.field{
+  display:block;
+  margin-bottom:18px;
+  font-size:12px;
+  color:#ccc;
+}
+.field input,.field select,.field textarea{
+  display:block;
+  background:#090909;
+  border:1px solid #333;
+  padding:13px;
+  width:100%;
+  color:white;
+  font-size:16px;
+  border-radius:0;
+  margin-top:8px;
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;
+  border-color:white;
+}
+.field textarea{resize:vertical}
+#formServices{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin:10px 0 20px;
+}
+.chip{
+  cursor:pointer;
+  position:relative;
+}
+.chip input{
+  position:absolute;
+  opacity:0;
+  width:100%;
+  height:100%;
+  margin:0;
+  cursor:pointer;
+}
+.chip span{
+  display:block;
+  padding:10px 12px;
+  border:1px solid #444;
+  font-size:13px;
+  color:#bbb;
+}
+.chip input:checked+span{
+  background:#ddd;
+  color:#090909;
+}
+.chip input:focus-visible+span{outline:2px solid white}
+#formEstimate{margin-bottom:20px;color:#ddd}
+.agreement{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+  font-size:13px;
+  color:#bbb;
+  margin-bottom:20px;
+}
+.agreement input{
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  accent-color:white;
+}
+#booking .btn{width:100%}
+#formError{color:#ef9d93;margin-bottom:12px;font-size:14px}
+#demoResult p{margin-block:22px}
+
+/* Повноекранна галерея */
+#lightbox{
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  background:#080808fa;
+  border:0;
+}
+#lightbox[open]{
+  display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto;
+}
+.light-top{padding:28px var(--pad)}
+.light-stage{
+  position:relative;
+  min-height:0;
+  display:grid;
+  place-items:center;
+  touch-action:pan-y;
+}
+.light-stage img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+.light-stage button{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:#09090999;
+}
+#lightPrev{left:20px}
+#lightNext{right:20px}
+#lightCaption{
+  text-align:center;
+  color:#ccc;
+  padding:24px;
+  font-size:14px;
+}
+
+/* Мобільне меню */
+#mobileMenu{
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  background:#090909;
+  border:0;
+  margin:0;
+  padding:25px var(--pad);
+}
+.mobile-links{margin-top:60px}
+.mobile-links a{
+  display:block;
+  padding-block:15px;
+  border-bottom:1px solid var(--line);
+  font-size:clamp(25px,8vw,52px);
+  font-weight:500;
+  line-height:1.25;
+  text-transform:uppercase;
+}
+.mobile-links small{
+  font:400 11px var(--display);
+  color:var(--silver);
+  margin-right:15px;
+}
+#mobileMenu .btn{width:100%;margin-top:35px}
+
+/* Адаптивність */
+@media(hover:hover){
+  .service-head:hover{padding-left:18px;color:var(--silver)}
+}
+@media(max-width:1150px){
+  .calculator{grid-template-columns:1fr}
+  .config{border-right:0;border-bottom:1px solid var(--line)}
+  .result{position:static}
+  .navigation{gap:17px}
+  .navigation a{font-size:10px}
+  .service-head{min-height:100px}
+}
+@media(max-width:1000px){
+  .navigation,.header .btn{display:none}
+  .burger{display:block}
+  .header-inner{min-height:72px}
+}
+@media(max-width:900px){
+  .hero{
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-start;
+    align-items:stretch;
+    min-height:100svh;
+    background:var(--bg);
+  }
+  .slides{
+    position:relative;
+    inset:auto;
+    width:100%;
+    height:clamp(285px,100vw,620px);
+    flex-shrink:0;
+    z-index:0;
+  }
+  .slide img{
+    object-fit:cover;
+    object-position:50% 31%;
+    transform:none!important;
+    animation:none!important;
+  }
+  .hero-shade{
+    z-index:1;
+    height:clamp(285px,100vw,620px);
+    background:
+      linear-gradient(0deg,#090909 0%,transparent 13%),
+      linear-gradient(180deg,#09090970,transparent 22%);
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    padding-top:10px;
+    padding-bottom:35px;
+  }
+  .hero h1{
+    font-size:clamp(27px,8.5vw,72px);
+    margin-top:18px;
+  }
+  .hero .label{font-size:10px;letter-spacing:.19em}
+  .hero-description{margin-top:17px}
+  .hero-actions{margin-top:25px;gap:9px}
+  .hero-bottom{
+    position:relative;
+    left:auto;
+    bottom:auto;
+    transform:none;
+    padding-bottom:24px;
+    margin-top:auto;
+    gap:18px;
+  }
+  .scroll-link{display:none}
+  .philosophy-top,.philosophy-bottom,.studio-grid,.faq-grid{
+    grid-template-columns:1fr;
+    gap:35px;
+  }
+  .philosophy-bottom{margin-top:45px}
+  .section-heading{display:block}
+  .section-heading>p{margin-top:25px}
+  .service-head{
+    grid-template-columns:30px minmax(0,1fr) 44px;
+    gap:8px 12px;
+    min-height:90px;
+    padding-block:18px;
+  }
+  .service-name{font-size:clamp(18px,4vw,32px)}
+  .service-head .price{
+    grid-column:2;
+    grid-row:2;
+    font-size:13px;
+  }
+  .service-head .toggle{
+    grid-column:3;
+    grid-row:1/3;
+    width:42px;
+    height:42px;
+  }
+  .service-content{padding:5px 0 35px 42px;gap:25px}
+  .service-art{padding:20px}
+  .gallery{grid-template-columns:1fr;gap:45px}
+  .project:nth-child(2){
+    width:84%;
+    margin:0 0 0 auto;
+  }
+  .studio-image{position:relative;top:auto;aspect-ratio:5/4}
+  .studio-grid .title,.faq-grid .title{font-size:8vw}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .final{min-height:90svh}
+  .final .wrap{padding-block:65px}
+  .final img{object-position:50% 35%}
+}
+@media(max-width:600px){
+  :root{--space:75px}
+  .logo{font-size:16px}
+  .hero-actions .btn{width:100%;min-height:57px}
+  .hero-bottom .icon-btn{width:44px;height:44px}
+  .counter{font-size:11px}
+  .hero-description{font-size:15px}
+  .title{font-size:8.4vw}
+  .label{font-size:10px}
+  .section-heading>p{font-size:15px}
+  .service-content{grid-template-columns:1fr;padding-left:0}
+  .service-art{order:-1;flex-direction:row;align-items:center}
+  .service-art strong{font-size:50px}
+  .service-art b{font-size:18px}
+  .service-art small{display:none}
+  .cars{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .car{padding:16px 6px}
+  .car svg{max-width:180px}
+  .car b{font-size:11px}
+  .config,.result{padding:19px}
+  .option{font-size:14px;gap:10px;padding:13px 11px}
+  .option small{font-size:12px}
+  .total{font-size:clamp(36px,11vw,60px)}
+  .project-info b{font-size:16px}
+  .project-info small{font-size:13px}
+  .advantages li{gap:18px}
+  .advantages h3{font-size:18px}
+  .final{
+    min-height:100svh;
+    background:#090909;
+  }
+  .final picture{height:72%}
+  .final::after{
+    background:linear-gradient(
+      0deg,#090909 28%,#090909ba 39%,transparent 67%
+    );
+  }
+  .final .title{font-size:8.2vw}
+  .final p{font-size:16px}
+  .final .btn{width:100%}
+  .footer-grid{gap:35px 15px}
+  .footer-grid>div:first-child{grid-column:1/-1}
+  .footer-grid>div:nth-child(3){grid-column:1/-1;grid-row:3}
+  .footer p,.footer li{font-size:13px}
+  .footer-bottom{flex-direction:column;gap:12px}
+  .footer-logo{margin-top:50px}
+  #lightPrev{left:8px}
+  #lightNext{right:8px}
+  .answer{padding-right:5px;font-size:15px}
+  .modal-content{padding:24px 18px}
+}
+@media(max-width:360px){
+  :root{--pad:16px}
+  .hero .label{font-size:9px}
+  .hero-bottom{gap:12px}
+  .controls{gap:5px}
+  .hero h1{font-size:8.3vw}
+  .option{grid-template-columns:20px 1fr}
+  .option small{grid-column:2}
+  .car b{font-size:10px}
+  .service-head{grid-template-columns:25px minmax(0,1fr) 40px}
+  .service-name{font-size:16px}
+  .service-head .toggle{width:38px;height:38px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation:none!important;
+    transition:none!important;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<header class="header" id="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="VOLT — на початок">VOLT</a>
+
+    <nav class="navigation" aria-label="Головна навігація">
+      <a href="#services">Послуги</a>
+      <a href="#work">Наші роботи</a>
+      <a href="#studio">Про студію</a>
+      <a href="#calc">Розрахунок</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+
+    <button class="btn" data-book>Записатися <span>↗</span></button>
+
+    <button class="burger" id="burger" aria-label="Відкрити меню"
+      aria-controls="mobileMenu" aria-expanded="false">
+      <i></i><i></i>
+    </button>
+  </div>
+</header>
+
+<dialog id="mobileMenu" aria-label="Мобільне меню">
+  <a href="#top" class="logo">VOLT</a>
+  <button class="icon-btn close" data-close aria-label="Закрити меню">×</button>
+
+  <nav class="mobile-links">
+    <a href="#services"><small>01</small>Послуги</a>
+    <a href="#work"><small>02</small>Наші роботи</a>
+    <a href="#studio"><small>03</small>Про студію</a>
+    <a href="#calc"><small>04</small>Розрахунок</a>
+    <a href="#contacts"><small>05</small>Контакти</a>
+  </nav>
+
+  <button class="btn" data-book>Записатися <span>↗</span></button>
+</dialog>
+
+<main>
+
+<!-- ПЕРШИЙ ЕКРАН -->
+
+<section class="hero" id="hero" aria-label="Автомобілі VOLT" aria-roledescription="Карусель">
+
+  <div class="slides">
+
+    <figure class="slide active" aria-label="1 із 2">
+      <picture>
+        <source media="(max-width:900px)" srcset="./porsche-mobile.png">
+        <img src="./porsche.png" alt="Чорний Porsche 911 Turbo S у студійному освітленні"
+          fetchpriority="high" decoding="async" width="1672" height="941">
+      </picture>
+    </figure>
+
+    <figure class="slide" aria-label="2 із 2" aria-hidden="true">
+      <picture>
+        <source media="(max-width:900px)" srcset="./bmw-mobile.png">
+        <img src="./bmw.png" alt="Сріблястий BMW M4 Competition у темній студії"
+          fetchpriority="low" decoding="async" width="1672" height="941">
+      </picture>
+    </figure>
+
+  </div>
+
+  <div class="hero-shade"></div>
+
+  <div class="wrap hero-content">
+    <p class="label">Преміальний детейлінг — Київ</p>
+
+    <h1>
+      <span>Мистецтво</span>
+      <span>бездоганності.</span>
+    </h1>
+
+    <p class="hero-description">
+      Повертаємо автомобілю вигляд, заради якого ви його обрали.
+    </p>
+
+    <div class="hero-actions">
+      <button class="btn" data-book>Записатися <span>↗</span></button>
+      <a class="text-link" href="#calc">Розрахувати вартість <span>↗</span></a>
+    </div>
+  </div>
+
+  <div class="wrap hero-bottom">
+    <span class="counter" id="counter">01 / 02</span>
+
+    <div class="progress" aria-hidden="true">
+      <i id="progress"></i>
+    </div>
+
+    <div class="controls">
+      <button class="icon-btn" id="prev" aria-label="Попередня фотографія">←</button>
+      <button class="icon-btn" id="pause" aria-label="Пауза">Ⅱ</button>
+      <button class="icon-btn" id="next" aria-label="Наступна фотографія">→</button>
+    </div>
+
+    <a class="scroll-link" href="#philosophy">Прокрутіть ↓</a>
+  </div>
+
+</section>
+
+<!-- ФІЛОСОФІЯ -->
+
+<section class="section" id="philosophy">
+  <div class="wrap">
+
+    <div class="philosophy-top">
+      <p class="label">01 / Філософія</p>
+
+      <h2 class="statement reveal">
+        Для нас автомобіль — це більше, ніж засіб пересування.
+        Це <em>характер</em>, <em>точність</em> і сотні
+        <em>деталей</em>, які заслуговують на особливу увагу.
+      </h2>
+    </div>
+
+    <div class="philosophy-bottom">
+      <figure class="reveal">
+        <div class="crop detail-photo">
+          <img src="./porsche.png"
+            alt="Деталі кузова чорного Porsche 911"
+            loading="lazy" decoding="async">
+        </div>
+        <figcaption class="caption">Porsche 911 Turbo S · Ілюстрація</figcaption>
+      </figure>
+
+      <p class="reveal">
+        Ми не поспішаємо. Кожна робота починається з огляду
+        й розуміння стану автомобіля — і закінчується лише тоді,
+        коли результат витримує пильний погляд під будь-яким світлом.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ПОСЛУГИ -->
+
+<section class="section line" id="services">
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <div>
+        <p class="label">02 / Послуги</p>
+        <h2 class="title">Досконалість<span>у деталях.</span></h2>
+      </div>
+
+      <p>
+        Від відновлення лакофарбового покриття до комплексного
+        захисту вашого автомобіля.
+      </p>
+    </div>
+
+    <div id="serviceList"></div>
+
+  </div>
+</section>
+
+<!-- НАШІ РОБОТИ -->
+
+<section class="section line" id="work">
+  <div class="wrap">
+
+    <div class="section-heading reveal">
+      <div>
+        <p class="label">03 / Наші роботи</p>
+        <h2 class="title">Результат,<span>який видно.</span></h2>
+      </div>
+
+      <p>
+        Від глибини кольору до дзеркального блиску.
+        Результат нашого підходу — у кожній деталі.
+      </p>
+    </div>
+
+    <div class="gallery">
+
+      <button class="project reveal" data-project="0"
+        aria-label="Переглянути Porsche 911 Turbo S">
+        <span class="crop">
+          <img src="./porsche.png" alt="Porsche 911 Turbo S"
+            loading="lazy" decoding="async">
+        </span>
+
+        <span class="project-info">
+          <b>Porsche 911 Turbo S</b>
+          <small>Полірування кузова</small>
+          <i>↗</i>
+        </span>
+      </button>
+
+      <button class="project reveal" data-project="1"
+        aria-label="Переглянути BMW M4 Competition">
+        <span class="crop">
+          <img src="./bmw-mobile.png" alt="BMW M4 Competition"
+            loading="lazy" decoding="async">
+        </span>
+
+        <span class="project-info">
+          <b>BMW M4 Competition</b>
+          <small>Керамічне покриття</small>
+          <i>↗</i>
+        </span>
+      </button>
+
+    </div>
+
+    <p class="work-note">
+      Ілюстративні приклади, створені за допомогою ШІ.
+      Зображення не є фотографіями реальних клієнтських робіт.
+    </p>
+
+  </div>
+</section>
+
+<!-- ПРО СТУДІЮ -->
+
+<section class="section line" id="studio">
+  <div class="wrap studio-grid">
+
+    <figure class="crop studio-image reveal">
+      <img src="./bmw-mobile.png"
+        loading="lazy" decoding="async"
+        alt="Сріблястий BMW M4 у студійному освітленні">
+    </figure>
+
+    <div>
+      <p class="label">04 / Про VOLT</p>
+
+      <h2 class="title reveal">
+        Стандарти,<span>які ми обираємо.</span>
+      </h2>
+
+      <p class="studio-intro reveal">
+        VOLT — студія, де автомобіль сприймають як єдине ціле:
+        від стану лаку до дрібниць у салоні.
+        Спершу огляд і вимірювання, потім план робіт —
+        і лише після цього інструменти.
+      </p>
+
+      <ol class="advantages">
+        <li class="reveal">
+          <span class="number">01</span>
+          <div>
+            <h3>Індивідуальний підхід</h3>
+            <p>Складаємо програму догляду відповідно до стану автомобіля та ваших очікувань.</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <span class="number">02</span>
+          <div>
+            <h3>Професійні матеріали</h3>
+            <p>Використовуємо спеціалізовані засоби для лаку, шкіри, пластику та інших поверхонь.</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <span class="number">03</span>
+          <div>
+            <h3>Контроль кожного етапу</h3>
+            <p>Перевіряємо результати обробки під різними джерелами освітлення.</p>
+          </div>
+        </li>
+
+        <li class="reveal">
+          <span class="number">04</span>
+          <div>
+            <h3>Прозоре ціноутворення</h3>
+            <p>Погоджуємо остаточну вартість після огляду та до початку робіт.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+
+  </div>
+</section>
+
+<!-- КАЛЬКУЛЯТОР -->
+
+<section class="section line" id="calc">
+  <div class="wrap">
+
+    <p class="label">05 / Розрахунок</p>
+
+    <h2 class="title reveal">Вартість<span>догляду.</span></h2>
+
+    <div class="calculator reveal">
+
+      <div class="config">
+        <h3 class="step-title">
+          <span class="number">01</span>
+          Оберіть тип автомобіля
+        </h3>
+
+        <div class="cars" id="cars" role="radiogroup"
+          aria-label="Тип автомобіля"></div>
+
+        <p class="explanation">
+          Вартість залежить від класу автомобіля: розмір кузова,
+          площа поверхонь і складність обробки впливають на обсяг робіт.
+        </p>
+
+        <h3 class="step-title">
+          <span class="number">02</span>
+          Оберіть послуги
+        </h3>
+
+        <div class="options" id="options"></div>
+      </div>
+
+      <aside class="result">
+        <h3 class="step-title">
+          <span class="number">03</span>
+          Попередня вартість
+        </h3>
+
+        <p class="total" id="total" aria-live="polite">0 ₴</p>
+        <p id="resultMeta">Оберіть хоча б одну послугу</p>
+
+        <ul id="resultList"></ul>
+
+        <button class="btn" id="calcBook">
+          Записатися <span>↗</span>
+        </button>
+
+        <button class="btn outline" id="clear">
+          Очистити вибір
+        </button>
+      </aside>
+
+    </div>
+
+    <p class="calc-note">
+      Остаточна вартість визначається після огляду автомобіля.
+    </p>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="section line" id="faq">
+  <div class="wrap faq-grid">
+
+    <div>
+      <p class="label">06 / Запитання</p>
+      <h2 class="title reveal">Поширені<span>запитання.</span></h2>
+    </div>
+
+    <div id="faqList"></div>
+
+  </div>
+</section>
+
+<!-- ФІНАЛ -->
+
+<section class="final">
+  <picture>
+    <source media="(max-width:900px)" srcset="./porsche-mobile.png">
+    <img src="./porsche.png" alt="" loading="lazy" decoding="async">
+  </picture>
+
+  <div class="wrap">
+    <h2 class="title reveal">
+      Досконалість<span>починається тут.</span>
+    </h2>
+
+    <p class="reveal">Довірте нам деталі. Насолоджуйтеся результатом.</p>
+
+    <button class="btn" data-book>
+      Записатися до студії <span>↗</span>
+    </button>
+  </div>
+</section>
+
+</main>
+
+<!-- ФУТЕР -->
+
+<footer class="footer line" id="contacts">
+  <div class="wrap">
+
+    <div class="footer-grid">
+      <div>
+        <h3>VOLT Detailing</h3>
+        <p>Преміальний автомобільний детейлінг.</p>
+        <p>Київ, Україна.</p>
+        <a href="#top" class="btn outline">Нагору ↑</a>
+      </div>
+
+      <div>
+        <h3>Навігація</h3>
+        <ul>
+          <li><a href="#services">Послуги</a></li>
+          <li><a href="#work">Наші роботи</a></li>
+          <li><a href="#studio">Про студію</a></li>
+          <li><a href="#calc">Розрахунок</a></li>
+          <li><a href="#faq">Запитання</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Контакти</h3>
+        <p>Київ, Україна</p>
+        <p>+380 (XX) XXX XX XX</p>
+        <p>hello@example.com</p>
+      </div>
+
+      <div>
+        <h3>Графік роботи</h3>
+        <p>Пн–Сб: 09:00–19:00</p>
+        <p>Нд: за домовленістю</p>
+      </div>
+    </div>
+
+    <svg class="footer-logo" viewBox="0 0 400 90"
+      role="img" aria-label="VOLT">
+      <text x="0" y="81" fill="#f5f5f3"
+        font-size="100" font-weight="500"
+        textLength="400" lengthAdjust="spacingAndGlyphs">VOLT</text>
+    </svg>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> VOLT Detailing</span>
+      <span>Концепт сайту для портфоліо. VOLT — демонстраційний бренд.</span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ГАЛЕРЕЯ -->
+
+<dialog id="lightbox" aria-label="Перегляд робіт">
+  <div class="light-top">
+    <span class="counter" id="lightCounter">01 / 02</span>
+    <button class="icon-btn close" data-close aria-label="Закрити">×</button>
+  </div>
+
+  <div class="light-stage" id="lightStage">
+    <img id="lightImage" alt="">
+    <button class="icon-btn" id="lightPrev" aria-label="Попередня робота">←</button>
+    <button class="icon-btn" id="lightNext" aria-label="Наступна робота">→</button>
+  </div>
+
+  <p id="lightCaption" aria-live="polite"></p>
+</dialog>
+
+<!-- ФОРМА ЗАПИСУ -->
+
+<dialog id="booking" aria-labelledby="bookingTitle">
+
+  <button class="icon-btn close" data-close aria-label="Закрити форму">×</button>
+
+  <div class="modal-content">
+
+    <p class="label">VOLT Detailing</p>
+
+    <h2 id="bookingTitle">Запис на консультацію</h2>
+
+    <p class="demo-text">
+      Демонстраційна форма. Використовуйте тестові дані.
+      Заявки не надсилаються та не зберігаються сайтом.
+    </p>
+
+    <form id="bookingForm" novalidate autocomplete="off">
+
+      <label class="field">
+        Ваше ім'я
+        <input id="name" type="text" placeholder="Ім'я" required>
+      </label>
+
+      <label class="field">
+        Номер телефону
+        <input id="phone" type="tel" inputmode="tel"
+          placeholder="+380 (XX) XXX XX XX" required>
+      </label>
+
+      <label class="field">
+        Марка та модель автомобіля
+        <input id="model" type="text" placeholder="Наприклад, Porsche 911" required>
+      </label>
+
+      <label class="field">
+        Тип кузова
+        <select id="formCar"></select>
+      </label>
+
+      <p class="field" id="serviceLabel">Послуги</p>
+      <div id="formServices" role="group" aria-labelledby="serviceLabel"></div>
+
+      <p id="formEstimate" aria-live="polite"></p>
+
+      <label class="field">
+        Коментар
+        <textarea id="comment" rows="3" placeholder="Додаткова інформація"></textarea>
+      </label>
+
+      <label class="agreement">
+        <input type="checkbox" id="agree" required>
+        <span>Погоджуюся на обробку введених даних у межах цієї демонстраційної форми.</span>
+      </label>
+
+      <p id="formError" role="alert"></p>
+
+      <button class="btn" type="submit">
+        Перевірити заявку <span>↗</span>
+      </button>
+
+    </form>
+
+    <div id="demoResult" hidden tabindex="-1">
+      <p>
+        Форму заповнено коректно. Це демонстрація —
+        заявку не надіслано. Надсилання буде доступне
+        після підключення серверної системи.
+      </p>
+
+      <button class="btn outline" data-close>Закрити</button>
+    </div>
+
+  </div>
+</dialog>
+
+<noscript>
+  <p style="padding:25px;text-align:center">
+    Для роботи інтерактивних функцій сайту увімкніть JavaScript.
+  </p>
+</noscript>
+
+<script>
+'use strict';
+
+const $ = selector => document.querySelector(selector);
+const $$ = selector => [...document.querySelectorAll(selector)];
+
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const money = value =>
+  new Intl.NumberFormat('uk-UA').format(Math.round(value)) + '\u00A0₴';
+
+const pad = number => String(number).padStart(2,'0');
+
+$('#year').textContent = new Date().getFullYear();
+
+/* НАВІГАЦІЯ */
+
+const header = $('#header');
+const menu = $('#mobileMenu');
+const burger = $('#burger');
+
+function updateHeader(){
+  header.classList.toggle('scrolled',window.scrollY > 35);
+}
+
+window.addEventListener('scroll',updateHeader,{passive:true});
+updateHeader();
+
+burger.onclick = () => {
+  menu.showModal();
+  burger.setAttribute('aria-expanded','true');
+};
+
+menu.addEventListener('close',() => {
+  burger.setAttribute('aria-expanded','false');
+});
+
+$$('#mobileMenu a').forEach(link => {
+  link.addEventListener('click',() => menu.close());
+});
+
+window.addEventListener('resize',() => {
+  if(innerWidth > 1000 && menu.open) menu.close();
+});
+
+$$('[data-close]').forEach(button => {
+  button.addEventListener('click',() => {
+    button.closest('dialog').close();
+  });
+});
+
+$$('dialog').forEach(dialog => {
+  dialog.addEventListener('click',event => {
+    if(event.target !== dialog) return;
+
+    const r = dialog.getBoundingClientRect();
+
+    if(
+      event.clientX < r.left || event.clientX > r.right ||
+      event.clientY < r.top || event.clientY > r.bottom
+    ) dialog.close();
+  });
+});
+
+/* СВАЙПИ */
+
+function swipe(element,callback){
+  let x=0,y=0;
+
+  element.addEventListener('touchstart',event => {
+    if(event.touches.length !== 1) return;
+    x=event.touches[0].clientX;
+    y=event.touches[0].clientY;
+  },{passive:true});
+
+  element.addEventListener('touchend',event => {
+    const dx=event.changedTouches[0].clientX-x;
+    const dy=event.changedTouches[0].clientY-y;
+
+    if(Math.abs(dx)>55 && Math.abs(dx)>Math.abs(dy)*1.5){
+      callback(dx<0 ? 1 : -1);
+    }
+  },{passive:true});
+}
+
+/* ГОЛОВНИЙ СЛАЙДЕР */
+
+const slides=$$('.slide');
+const hero=$('#hero');
+
+let current=0;
+let paused=reduced;
+let visible=true;
+let elapsed=0;
+let last=performance.now();
+
+const duration=7000;
+
+function changeSlide(direction){
+  current=(current+direction+slides.length)%slides.length;
+
+  slides.forEach((slide,index)=>{
+    slide.classList.toggle('active',index===current);
+    slide.setAttribute('aria-hidden',String(index!==current));
+  });
+
+  $('#counter').textContent=pad(current+1)+' / '+pad(slides.length);
+  elapsed=0;
+}
+
+function updatePause(){
+  hero.classList.toggle('paused',paused);
+  $('#pause').textContent=paused?'▷':'Ⅱ';
+  $('#pause').setAttribute('aria-pressed',String(paused));
+  $('#pause').setAttribute(
+    'aria-label',
+    paused?'Відновити автоперемикання':'Призупинити автоперемикання'
+  );
+}
+
+$('#prev').onclick=()=>changeSlide(-1);
+$('#next').onclick=()=>changeSlide(1);
+
+$('#pause').onclick=()=>{
+  paused=!paused;
+  updatePause();
+};
+
+updatePause();
+
+swipe(hero,changeSlide);
+
+if('IntersectionObserver' in window){
+  new IntersectionObserver(entries=>{
+    visible=entries[0].isIntersecting;
+  }).observe(hero);
+}
+
+function runSlider(time){
+  const delta=Math.max(0,Math.min(time-last,100));
+  last=time;
+
+  if(!paused && visible && !document.hidden && !$('dialog[open]')){
+    elapsed+=delta;
+
+    if(elapsed>=duration) changeSlide(1);
+
+    $('#progress').style.transform='scaleX('+elapsed/duration+')';
+  }
+
+  requestAnimationFrame(runSlider);
+}
+
+requestAnimationFrame(runSlider);
+
+/* ПОСЛУГИ */
+
+const services=[
+  {
+    id:'polish',
+    name:'Полірування кузова',
+    price:6000,
+    time:'1–3 дні',
+    description:'Усуваємо дрібні подряпини, голограми й тьмяність лаку та повертаємо кольору глибину.',
+    items:[
+      'Детальна мийка та очищення кузова',
+      'Вимірювання товщини покриття',
+      'Коригувальне полірування',
+      'Фінішна обробка',
+      'Нанесення захисного шару'
+    ]
+  },
+  {
+    id:'ceramic',
+    name:'Керамічне покриття',
+    price:10000,
+    time:'2–4 дні',
+    description:'Створюємо захисний гідрофобний шар, який підкреслює глибину кольору та спрощує догляд.',
+    items:[
+      'Підготовка поверхні',
+      'Коригувальне полірування',
+      'Знежирення кузова',
+      'Нанесення керамічного складу',
+      'Контроль полімеризації'
+    ]
+  },
+  {
+    id:'film',
+    name:'Обклеювання захисною плівкою',
+    price:45000,
+    time:'3–7 днів',
+    description:'Прозора поліуретанова плівка допомагає захистити кузов від сколів, реагентів і дрібних пошкоджень.',
+    items:[
+      'Огляд кузова та підбір зон',
+      'Очищення і підготовка',
+      'Монтаж захисної плівки',
+      'Обробка країв і стиків',
+      'Фінальний контроль'
+    ]
+  },
+  {
+    id:'interior',
+    name:'Хімчистка салону',
+    price:5000,
+    time:'1 день',
+    description:'Глибоке очищення салону з делікатним підходом до кожного матеріалу.',
+    items:[
+      'Очищення важкодоступних зон',
+      'Хімчистка текстилю',
+      'Догляд за шкірою',
+      'Очищення пластику та дверних карт',
+      'Сушіння салону'
+    ]
+  },
+  {
+    id:'wash',
+    name:'Детейлінг-мийка',
+    price:1500,
+    time:'2–4 години',
+    description:'Багатоетапна ручна мийка з ретельним очищенням кузова, дисків і колісних арок.',
+    items:[
+      'Попередня безконтактна мийка',
+      'Ручне очищення кузова',
+      'Очищення колісних дисків',
+      'Делікатне сушіння',
+      'Фінішний захист'
+    ]
+  },
+  {
+    id:'chrome',
+    name:'Антихром',
+    price:6000,
+    time:'1–2 дні',
+    description:'Змінюємо зовнішній вигляд хромованих елементів, створюючи стриманий чорний фініш.',
+    items:[
+      'Огляд декоративних елементів',
+      'Підготовка поверхонь',
+      'Підбір матеріалу',
+      'Монтаж плівки або покриття',
+      'Контроль якості'
+    ]
+  }
+];
+
+$('#serviceList').innerHTML=services.map((s,i)=>`
+  <details class="service reveal">
+    <summary class="service-head">
+      <span class="number">${pad(i+1)}</span>
+      <span class="service-name">${s.name}</span>
+      <span class="price">від ${money(s.price)}</span>
+      <span class="toggle" aria-hidden="true">+</span>
+    </summary>
+
+    <div class="service-content">
+      <div>
+        <p>${s.description}</p>
+        <ul>${s.items.map(item=>`<li>${item}</li>`).join('')}</ul>
+        <button class="btn" data-service="${s.id}">
+          Записатися <span>↗</span>
+        </button>
+      </div>
+
+      <div class="service-art">
+        <small>VOLT / Послуга</small>
+        <strong>${pad(i+1)}</strong>
+        <div>
+          <small>Тривалість робіт</small><br>
+          <b>${s.time}</b>
+        </div>
+      </div>
+    </div>
+  </details>
+`).join('');
+
+$$('.service').forEach(detail=>{
+  detail.addEventListener('toggle',()=>{
+    if(detail.open){
+      $$('.service').forEach(other=>{
+        if(other!==detail) other.open=false;
+      });
+    }
+    window.ScrollTrigger?.refresh();
+  });
+});
+
+/* ГАЛЕРЕЯ */
+
+const projects=[
+  {
+    name:'Porsche 911 Turbo S',
+    service:'Полірування кузова',
+    desktop:'./porsche.png',
+    mobile:'./porsche-mobile.png'
+  },
+  {
+    name:'BMW M4 Competition',
+    service:'Керамічне покриття',
+    desktop:'./bmw.png',
+    mobile:'./bmw-mobile.png'
+  }
+];
+
+const lightbox=$('#lightbox');
+let projectIndex=0;
+
+function showProject(index){
+  projectIndex=(index+projects.length)%projects.length;
+
+  const project=projects[projectIndex];
+
+  $('#lightImage').src=innerWidth<=700
+    ?project.mobile:project.desktop;
+
+  $('#lightImage').alt=project.name;
+  $('#lightCounter').textContent=
+    pad(projectIndex+1)+' / '+pad(projects.length);
+
+  $('#lightCaption').textContent=
+    project.name+' — '+project.service+' · Ілюстративний приклад';
+}
+
+$$('[data-project]').forEach(button=>{
+  button.onclick=()=>{
+    showProject(Number(button.dataset.project));
+    lightbox.showModal();
+  };
+});
+
+$('#lightPrev').onclick=()=>showProject(projectIndex-1);
+$('#lightNext').onclick=()=>showProject(projectIndex+1);
+
+swipe($('#lightStage'),direction=>showProject(projectIndex+direction));
+
+lightbox.addEventListener('keydown',event=>{
+  if(event.key==='ArrowLeft') showProject(projectIndex-1);
+  if(event.key==='ArrowRight') showProject(projectIndex+1);
+});
+
+window.addEventListener('resize',()=>{
+  if(lightbox.open) showProject(projectIndex);
+});
+
+/* SVG-СИЛУЕТИ АВТОМОБІЛІВ */
+
+const cars=[
+  {
+    id:'sedan',
+    name:'Седан',
+    k:1,
+    wheels:[[56,72,15],[203,72,15]],
+    body:`M12 65L12 55Q14 49 23 47L57 42
+      L82 28Q88 24 99 24H144Q153 24 160 29
+      L184 43L226 48Q242 50 246 57V68
+      L221 70C220 47 186 47 185 70H74
+      C73 47 39 47 38 70H19Q12 70 12 65Z`,
+    details:`M68 42L88 30Q92 28 99 28H143Q150 28 156 32
+      L173 42Z M116 28V42 M121 28V42
+      M75 43L80 65Q82 69 89 69
+      M118 43V69 M168 44L164 67
+      M91 47H101 M132 47H142
+      M16 54L33 52L38 56H16
+      M218 50L241 54L245 58H226Z
+      M230 62H244 M233 65H244
+      M17 62H34 M78 65H181
+      M78 51Q128 55 183 49
+      M161 42L164 38H173L175 43
+      M38 67Q40 52 56 52Q72 52 74 67
+      M185 67Q187 52 203 52Q219 52 221 67`
+  },
+  {
+    id:'coupe',
+    name:'Купе',
+    k:1,
+    wheels:[[59,72,16],[201,73,15]],
+    body:`M12 65L15 55Q19 49 32 46
+      Q48 40 69 34Q91 23 114 23
+      Q139 22 157 34L177 45
+      Q210 46 231 53Q243 57 247 66
+      L246 71H219C218 48 184 48 183 71H78
+      C77 46 41 46 40 71H20Q12 71 12 65Z`,
+    details:`M68 43Q93 27 113 27Q135 26 151 36L164 44Z
+      M108 28L102 43 M106 28L100 43
+      M100 44L94 63Q94 69 103 69
+      M162 44L161 64Q160 69 153 69H103
+      M109 49H119 M83 50L89 53L84 61
+      M14 55H35L39 58H15 M12 64H35
+      M17 48L16 44H42L45 47
+      M212 49Q224 47 230 54Q227 59 215 56Z
+      M224 64H243 M225 67H245
+      M78 66H181 M153 43L159 39H167L170 44
+      M36 49L46 48 M38 51L47 50
+      M40 68Q42 51 59 51Q76 51 78 68
+      M183 68Q185 53 201 53Q217 53 219 68`
+  },
+  {
+    id:'crossover',
+    name:'Кросовер',
+    k:1.2,
+    wheels:[[57,70,17],[201,70,17]],
+    body:`M13 61V45Q14 40 22 38L49 32
+      L74 20Q80 17 92 17H139Q151 17 160 24
+      L182 39L225 45Q242 48 246 56V66
+      L222 68C220 42 182 42 180 68H78
+      C76 42 38 42 36 68H19Q13 68 13 61Z`,
+    details:`M39 37L76 23Q82 21 93 21H139Q147 21 155 27
+      L171 39Z M78 23L72 37 M112 21V38 M117 21V38
+      M68 38L78 54L82 65 M115 39V65
+      M168 40L165 65 M88 44H99 M128 44H139
+      M65 17L82 14H143L152 17
+      M16 43L35 41L40 46H16
+      M216 45Q231 45 241 51L222 52Z
+      M226 58H245 M228 62H245
+      M15 59H32 M81 62H177 M82 65H177
+      M157 39L165 35H174L177 40
+      M36 64Q40 46 57 46Q74 46 78 64
+      M180 64Q184 46 201 46Q218 46 222 64`
+  },
+  {
+    id:'suv',
+    name:'Позашляховик',
+    k:1.4,
+    wheels:[[62,69,18],[199,69,18]],
+    body:`M24 60V17Q24 13 29 13H155
+      Q161 13 164 18L176 35H226Q235 35 235 43
+      V54H242V65H221L218 54L211 47H187L179 54L177 65
+      H84L81 54L74 47H50L42 54L40 65H24Z`,
+    details:`M29 18H65V35H29Z M70 18H109V35H70Z
+      M114 18H154L167 35H114Z
+      M68 15V44 M111 15V63 M171 35V63
+      M85 39H96 M127 39H138
+      M25 40H168 M84 58H174 M84 62H174
+      M20 25H24V52H20Q14 52 14 48V29Q14 25 20 25Z
+      M29 40H35V50H29Z M25 57H38
+      M224 40A5 5 0 1 0 224 50A5 5 0 1 0 224 40
+      M224 43A2 2 0 1 0 224 47A2 2 0 1 0 224 43
+      M235 53H225 M225 58H241 M225 62H241
+      M33 9H150 M38 9V13 M145 9V13
+      M158 32L164 28H175V35H164
+      M40 65L37 62L40 52L48 44H76L84 52L87 65
+      M177 65L174 62L177 52L185 44H213L221 52L224 65`
+  }
+];
+
+function wheel([x,y,r]){
+  let spokes='';
+
+  for(let i=0;i<10;i++){
+    const angle=i*Math.PI/5;
+    const x1=x+Math.cos(angle)*r*.22;
+    const y1=y+Math.sin(angle)*r*.22;
+    const x2=x+Math.cos(angle+.15)*r*.72;
+    const y2=y+Math.sin(angle+.15)*r*.72;
+
+    spokes+=`<path d="M${x1} ${y1}L${x2} ${y2}"/>`;
+  }
+
+  return `
+    <circle cx="${x}" cy="${y}" r="${r}"/>
+    <g class="fine">
+      <circle cx="${x}" cy="${y}" r="${r*.78}"/>
+      <circle cx="${x}" cy="${y}" r="${r*.65}"/>
+      <circle cx="${x}" cy="${y}" r="${r*.22}"/>
+      ${spokes}
+    </g>
+  `;
+}
+
+function carDrawing(car){
+  return `
+    <svg viewBox="0 0 260 98" aria-hidden="true">
+      <path d="M8 89H252" opacity=".22"/>
+      <path d="${car.body}"/>
+      <path class="fine" d="${car.details}"/>
+      ${car.wheels.map(wheel).join('')}
+    </svg>
+  `;
+}
+
+/* КАЛЬКУЛЯТОР */
+
+let selectedCar=0;
+const selected=new Set();
+
+$('#cars').innerHTML=cars.map((car,i)=>`
+  <button class="car" data-car="${i}" role="radio"
+    aria-checked="${i===0}" tabindex="${i===0?0:-1}">
+    ${carDrawing(car)}
+    <b>${car.name}</b>
+  </button>
+`).join('');
+
+$('#options').innerHTML=services.map(s=>`
+  <button class="option" data-option="${s.id}" aria-pressed="false">
+    <span class="check" aria-hidden="true">✓</span>
+    <span>${s.name}</span>
+    <small>від ${money(s.price)}</small>
+  </button>
+`).join('');
+
+function calculate(ids,carIndex){
+  return services
+    .filter(s=>ids.has(s.id))
+    .reduce((sum,s)=>sum+s.price,0)*cars[carIndex].k;
+}
+
+function renderCalculator(){
+  const car=cars[selectedCar];
+  const sum=calculate(selected,selectedCar);
+
+  $('#total').textContent=money(sum);
+
+  $('#resultMeta').textContent=selected.size
+    ?car.name+' · Послуг: '+selected.size
+    :'Оберіть хоча б одну послугу';
+
+  $('#resultList').innerHTML=services
+    .filter(s=>selected.has(s.id))
+    .map(s=>`
+      <li>
+        <span>${s.name}</span>
+        <span>${money(s.price*car.k)}</span>
+      </li>
+    `).join('');
+
+  $$('.car').forEach((button,i)=>{
+    button.setAttribute('aria-checked',String(i===selectedCar));
+    button.tabIndex=i===selectedCar?0:-1;
+  });
+
+  $$('.option').forEach(button=>{
+    const id=button.dataset.option;
+    const service=services.find(s=>s.id===id);
+
+    button.setAttribute('aria-pressed',String(selected.has(id)));
+
+    button.querySelector('small').textContent=
+      'від '+money(service.price*car.k);
+  });
+
+  $('#clear').disabled=!selected.size;
+}
+
+$$('.car').forEach((button,i)=>{
+  button.onclick=()=>{
+    selectedCar=i;
+    renderCalculator();
+  };
+});
+
+$('#cars').addEventListener('keydown',event=>{
+  const keys=['ArrowRight','ArrowDown','ArrowLeft','ArrowUp'];
+
+  if(!keys.includes(event.key)) return;
+
+  event.preventDefault();
+
+  const direction=['ArrowRight','ArrowDown'].includes(event.key)?1:-1;
+
+  selectedCar=(selectedCar+direction+cars.length)%cars.length;
+
+  renderCalculator();
+  $$('.car')[selectedCar].focus();
+});
+
+$$('.option').forEach(button=>{
+  button.onclick=()=>{
+    const id=button.dataset.option;
+
+    if(selected.has(id)) selected.delete(id);
+    else selected.add(id);
+
+    renderCalculator();
+  };
+});
+
+$('#clear').onclick=()=>{
+  selected.clear();
+  selectedCar=0;
+  renderCalculator();
+};
+
+renderCalculator();
+
+/* ЗАПИТАННЯ */
+
+const questions=[
+  [
+    'Скільки часу займає детейлінг?',
+    'Детейлінг-мийка займає кілька годин, полірування або керамічне покриття — від одного до кількох днів. Обклеювання захисною плівкою може тривати до тижня.'
+  ],
+  [
+    'Як довго тримається керамічне покриття?',
+    'Термін залежить від обраного складу, умов експлуатації та регулярності догляду. Професійні покриття можуть зберігати свої властивості протягом кількох років.'
+  ],
+  [
+    'Чим відрізняється полірування від кераміки?',
+    'Полірування усуває дрібні дефекти лаку, а керамічне покриття створює захисний шар. Ці процедури часто поєднують.'
+  ],
+  [
+    'Чи можна залишити автомобіль на декілька днів?',
+    'Так, під час багатоденних робіт автомобіль перебуває у закритому приміщенні студії.'
+  ],
+  [
+    'Як визначити остаточну вартість?',
+    'Калькулятор дає попередню оцінку. Остаточна вартість залежить від стану покриття, розміру автомобіля і погодженого обсягу робіт.'
+  ],
+  [
+    'Як доглядати за автомобілем після обробки?',
+    'Дотримуйтеся рекомендацій виробника покриття. Використовуйте делікатні засоби для мийки та уникайте абразивних матеріалів.'
+  ]
+];
+
+$('#faqList').innerHTML=questions.map(([q,a])=>`
+  <details>
+    <summary class="question">
+      <span>${q}</span>
+      <span class="toggle" aria-hidden="true">+</span>
+    </summary>
+    <p class="answer">${a}</p>
+  </details>
+`).join('');
+
+$$('#faqList details').forEach(detail=>{
+  detail.addEventListener('toggle',()=>window.ScrollTrigger?.refresh());
+});
+
+/* ФОРМА ЗАПИСУ */
+
+const booking=$('#booking');
+const form=$('#bookingForm');
+
+$('#formCar').innerHTML=cars.map((car,i)=>`
+  <option value="${i}">${car.name}</option>
+`).join('');
+
+$('#formServices').innerHTML=services.map(s=>`
+  <label class="chip">
+    <input type="checkbox" value="${s.id}">
+    <span>${s.name}</span>
+  </label>
+`).join('');
+
+function updateFormEstimate(){
+  const chosen=new Set(
+    $$('#formServices input:checked').map(input=>input.value)
+  );
+
+  const sum=calculate(chosen,Number($('#formCar').value));
+
+  $('#formEstimate').textContent=chosen.size
+    ?'Орієнтовна вартість: '+money(sum)
+    :'';
+}
+
+function openBooking(ids=[],carIndex=0){
+  if(menu.open) menu.close();
+
+  form.reset();
+  form.hidden=false;
+
+  $('#demoResult').hidden=true;
+  $('#formError').textContent='';
+  $('#formCar').value=String(carIndex);
+
+  $$('#formServices input').forEach(input=>{
+    input.checked=ids.includes(input.value);
+  });
+
+  updateFormEstimate();
+
+  booking.showModal();
+  booking.scrollTop=0;
+}
+
+$$('[data-book]').forEach(button=>{
+  button.onclick=()=>openBooking();
+});
+
+$$('[data-service]').forEach(button=>{
+  button.onclick=()=>openBooking([button.dataset.service]);
+});
+
+$('#calcBook').onclick=()=>{
+  openBooking([...selected],selectedCar);
+};
+
+$('#formCar').onchange=updateFormEstimate;
+$('#formServices').onchange=updateFormEstimate;
+
+$('#phone').addEventListener('input',event=>{
+  let digits=event.target.value.replace(/\D/g,'');
+
+  if(digits.startsWith('380')) digits=digits.slice(3);
+  else if(digits.startsWith('0')) digits=digits.slice(1);
+
+  digits=digits.slice(0,9);
+
+  if(!digits.length){
+    event.target.value='';
+    return;
+  }
+
+  let formatted='+380 ('+digits.slice(0,2);
+
+  if(digits.length>2) formatted+=') '+digits.slice(2,5);
+  if(digits.length>5) formatted+=' '+digits.slice(5,7);
+  if(digits.length>7) formatted+=' '+digits.slice(7,9);
+
+  event.target.value=formatted;
+});
+
+form.addEventListener('submit',event=>{
+  event.preventDefault();
+
+  function error(message,field){
+    $('#formError').textContent=message;
+    field.focus();
+  }
+
+  if($('#name').value.trim().length<2 ||
+    !/\p{L}/u.test($('#name').value)){
+    return error('Вкажіть ваше ім’я.',$('#name'));
+  }
+
+  if(!/^380\d{9}$/.test($('#phone').value.replace(/\D/g,''))){
+    return error('Введіть повний номер телефону.',$('#phone'));
+  }
+
+  if($('#model').value.trim().length<2){
+    return error('Вкажіть марку та модель автомобіля.',$('#model'));
+  }
+
+  if(!$('#agree').checked){
+    return error('Підтвердьте згоду для перевірки форми.',$('#agree'));
+  }
+
+  form.reset();
+  form.hidden=true;
+  $('#demoResult').hidden=false;
+  $('#demoResult').focus();
+
+  // Демонстрація: запити на сервер не виконуються.
+  // Дані не записуються в локальне сховище.
+});
+
+booking.addEventListener('close',()=>{
+  form.reset();
+  $('#formError').textContent='';
+  $('#formEstimate').textContent='';
+});
+</script>
+
+<!-- Плавні анімації -->
+
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+  if(reduced || !window.gsap || !window.ScrollTrigger) return;
+
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.from('.header-inner',{
+    y:-15,
+    opacity:0,
+    duration:1,
+    ease:'power3.out',
+    clearProps:'transform,opacity'
+  });
+
+  gsap.from('.hero-content > *',{
+    y:30,
+    opacity:0,
+    duration:1.15,
+    stagger:.13,
+    ease:'power3.out',
+    clearProps:'transform,opacity'
+  });
+
+  gsap.from('.hero-bottom > *',{
+    y:12,
+    opacity:0,
+    duration:.9,
+    stagger:.08,
+    delay:.5,
+    ease:'power3.out',
+    clearProps:'transform,opacity'
+  });
+
+  $$('.reveal').forEach(element=>{
+    gsap.from(element,{
+      opacity:0,
+      y:30,
+      duration:1,
+      ease:'power3.out',
+      clearProps:'opacity,transform',
+      scrollTrigger:{
+        trigger:element,
+        start:'top 93%',
+        once:true
+      }
+    });
+  });
+
+  window.addEventListener('load',()=>ScrollTrigger.refresh());
+
+  if(document.fonts){
+    document.fonts.ready.then(()=>ScrollTrigger.refresh());
+  }
+});
+</script>
+
+</body>
+</html>
